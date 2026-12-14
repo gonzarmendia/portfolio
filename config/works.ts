@@ -42,6 +42,7 @@ export interface MarketingSubSection {
   title: string;
   subtitle: string;
   description: string;
+  logo?: string;
   projects: MarketingProject[];
 }
 
@@ -187,8 +188,9 @@ export const marketingSections: MarketingSubSection[] = [
     id: "brand-campaigns",
     title: "Black Sheep",
     subtitle: "01 / Content Creation",
+    logo: "/images/black-sheep-logo.png",
     description:
-      "Event filming, social media content creation, and dynamic video editing crafted to captivate audiences and maximize engagement.",
+      "Live event filming, social media content creation, and bold video editing built to stand out and engage audiences.",
     projects: [
       {
         id: "arch-materials-campaign",

@@ -40,7 +40,20 @@ export function MarketingSection({ sections }: MarketingSectionProps) {
               <span className="marketing-subsection__label">
                 {section.subtitle}
               </span>
-              <h3 className="marketing-subsection__title">{section.title}</h3>
+              {section.logo ? (
+                <div className="marketing-subsection__brand">
+                  <img
+                    src={section.logo}
+                    alt={`${section.title} logo`}
+                    className="marketing-subsection__logo"
+                  />
+                  <h3 className="marketing-subsection__title marketing-subsection__title--brand">
+                    {section.title}
+                  </h3>
+                </div>
+              ) : (
+                <h3 className="marketing-subsection__title">{section.title}</h3>
+              )}
               <p className="marketing-subsection__desc">{section.description}</p>
             </div>
 
