@@ -33,6 +33,7 @@ export interface MarketingProject {
   metrics?: string;
   description: string;
   thumbnail: string;
+  videoUrl?: string;
   href: string;
 }
 
@@ -198,7 +199,8 @@ export const marketingSections: MarketingSubSection[] = [
         deliverables: ["Sporting Event", "Content Creation", "Promotional Video"],
         description:
           "Marketing video meant to promote boxing champion and event. Showcased in a live sporting assembly.",
-        thumbnail: "/images/works-campaign.jpg",
+        thumbnail: "https://i.ytimg.com/vi/lOEzRr-8vTY/maxresdefault.jpg",
+        videoUrl: "https://youtu.be/lOEzRr-8vTY",
         href: "/works/arch-materials-campaign",
       },
       {
@@ -411,15 +413,16 @@ export const projectsDetails: Record<string, ProjectDetails> = {
     client: "Architectural Materials Brand",
     year: "2026",
     timeline: "8 weeks",
-    thumbnail: "/images/works-campaign.jpg",
-    heroImage: "/images/works-campaign.jpg",
+    thumbnail: "https://i.ytimg.com/vi/lOEzRr-8vTY/maxresdefault.jpg",
+    heroImage: "https://i.ytimg.com/vi/lOEzRr-8vTY/maxresdefault.jpg",
+    videoUrl: "https://youtu.be/lOEzRr-8vTY",
     description:
       "Marketing video meant to promote boxing champion and event. Showcased in a live sporting assembly.",
     fullDescription:
       "Marketing video meant to promote boxing champion and event. Showcased in a live sporting assembly.",
     role: "Creative Director, Video Director",
     tools: ["DaVinci Resolve", "Figma", "Premiere Pro"],
-    links: [{ label: "View Campaign", href: "#", target: "_blank" }],
+    links: [{ label: "Watch on YouTube", href: "https://youtu.be/lOEzRr-8vTY", target: "_blank" }],
   },
   "lumina-lifestyle": {
     id: "lumina-lifestyle",

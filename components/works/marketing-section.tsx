@@ -56,11 +56,27 @@ export function MarketingSection({ sections }: MarketingSectionProps) {
                   viewport={{ once: true, margin: "-60px" }}
                 >
                   <div className="marketing-card__thumb">
-                    <div className="marketing-card__thumb-inner">
-                      <span className="marketing-card__client">
-                        {project.client}
-                      </span>
-                    </div>
+                    {project.videoUrl ? (
+                      <a
+                        href={project.videoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="marketing-card__thumb-link"
+                        aria-label={`Watch ${project.title} on YouTube`}
+                      >
+                        <img
+                          src={project.thumbnail}
+                          alt={project.title}
+                          className="marketing-card__thumb-img"
+                        />
+                      </a>
+                    ) : (
+                      <div className="marketing-card__thumb-inner">
+                        <span className="marketing-card__client">
+                          {project.client}
+                        </span>
+                      </div>
+                    )}
                   </div>
 
                   <div className="marketing-card__content">
