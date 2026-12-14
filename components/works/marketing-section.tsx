@@ -17,11 +17,11 @@ export function MarketingSection({ sections }: MarketingSectionProps) {
       <div className="works-marketing__header">
         <span className="works-eyebrow">02 — MARKETING</span>
         <h2 id="marketing-title" className="works-section-title">
-          Marketing &amp; Strategy
+          Marketing &amp; Social Media
         </h2>
         <p className="works-section-desc">
-          Campaign direction, social media strategy, creative direction, and
-          visual identity work for brands and creators.
+          Social media content creation, creative direction and visual
+          storytelling.
         </p>
       </div>
 
