@@ -20,8 +20,8 @@ export function MarketingSection({ sections }: MarketingSectionProps) {
           Marketing &amp; Social Media
         </h2>
         <p className="works-section-desc">
-          Social media content creation, creative direction and visual
-          storytelling.
+          Social media content creation, creative direction{" "}
+          <span className="whitespace-nowrap">and visual storytelling.</span>
         </p>
       </div>
 

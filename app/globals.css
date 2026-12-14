@@ -1546,6 +1546,10 @@ a {
   margin-bottom: clamp(56px, 8vw, 112px);
 }
 
+.works-marketing__header .works-section-desc {
+  max-width: 720px;
+}
+
 .works-marketing__body {
   display: flex;
   flex-direction: column;

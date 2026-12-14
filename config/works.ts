@@ -184,21 +184,20 @@ export const filmmakingProjects: FilmmakingProject[] = [
 export const marketingSections: MarketingSubSection[] = [
   {
     id: "brand-campaigns",
-    title: "Brand Campaigns & Commercials",
-    subtitle: "01 / COMMERCIAL DIRECTION",
+    title: "Black Sheep",
+    subtitle: "01 / Content Creation",
     description:
-      "Multi-channel commercial campaigns, brand positioning films, and hero launch assets designed for emotional resonance and memorability.",
+      "Event filming, social media content creation, and dynamic video editing crafted to captivate audiences and maximize engagement.",
     projects: [
       {
         id: "arch-materials-campaign",
-        title: "Architectural Form Launch",
-        subtitle: "Global Product Campaign",
+        title: "Liga de Combate",
+        subtitle: "Boxing Champion Marketing Campaign",
         client: "Architectural Materials Brand",
-        year: "2024",
-        deliverables: ["Commercial Film", "Brand Positioning", "Digital Lookbook"],
-        metrics: "200K+ Impressions / 3.4x Engagement Lift",
+        year: "2026",
+        deliverables: ["Sporting Event", "Content Creation", "Promotional Video"],
         description:
-          "Comprehensive product launch campaign celebrating architectural texture and minimalist form across digital channels, PR, and web experience.",
+          "Marketing video meant to promote boxing champion and event. Showcased in a live sporting assembly.",
         thumbnail: "/images/works-campaign.jpg",
         href: "/works/arch-materials-campaign",
       },
@@ -407,19 +406,18 @@ export const projectsDetails: Record<string, ProjectDetails> = {
   },
   "arch-materials-campaign": {
     id: "arch-materials-campaign",
-    title: "Architectural Form Launch",
-    subtitle: "Global Product Campaign",
+    title: "Liga de Combate",
+    subtitle: "Boxing Champion Marketing Campaign",
     client: "Architectural Materials Brand",
-    year: "2024",
+    year: "2026",
     timeline: "8 weeks",
     thumbnail: "/images/works-campaign.jpg",
     heroImage: "/images/works-campaign.jpg",
     description:
-      "Comprehensive product launch campaign celebrating architectural texture and minimalist form.",
+      "Marketing video meant to promote boxing champion and event. Showcased in a live sporting assembly.",
     fullDescription:
-      "A complete commercial launch campaign bridging architectural design and cinematic advertising. From high-fashion editorial stills to hero video assets, the project elevated the brand's aesthetic standing in modern luxury architecture.",
+      "Marketing video meant to promote boxing champion and event. Showcased in a live sporting assembly.",
     role: "Creative Director, Video Director",
-    results: "200K+ Impressions, 3.4x Engagement Lift",
     tools: ["DaVinci Resolve", "Figma", "Premiere Pro"],
     links: [{ label: "View Campaign", href: "#", target: "_blank" }],
   },
