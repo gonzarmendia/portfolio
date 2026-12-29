@@ -259,10 +259,11 @@ export const marketingSections: MarketingSubSection[] = [
   },
   {
     id: "creative-direction",
-    title: "Creative Direction & Visual Identity",
-    subtitle: "03 / BRAND ARCHITECTURE",
+    title: "IOTC",
+    subtitle: "03 / Documentary Reels",
+    wordmark: "/images/iotc-logo.png",
     description:
-      "Brand aesthetic guidelines, moodboard direction, product styling, and cohesive visual universe design across all customer touchpoints.",
+      "Filmed interviews and awareness-driven documentary reels for IOTC, chronicling U.S. doctors providing donated medical equipment and specialized procedural training to local physicians in African communities.",
     projects: [
       {
         id: "atelier-solitude",
