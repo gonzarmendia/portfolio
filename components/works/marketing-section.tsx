@@ -40,7 +40,15 @@ export function MarketingSection({ sections }: MarketingSectionProps) {
               <span className="marketing-subsection__label">
                 {section.subtitle}
               </span>
-              {section.logo ? (
+              {section.wordmark ? (
+                <h3 className="marketing-subsection__title marketing-subsection__title--wordmark">
+                  <img
+                    src={section.wordmark}
+                    alt={section.title}
+                    className="marketing-subsection__wordmark"
+                  />
+                </h3>
+              ) : section.logo ? (
                 <div className="marketing-subsection__brand">
                   <img
                     src={section.logo}

@@ -43,6 +43,7 @@ export interface MarketingSubSection {
   subtitle: string;
   description: string;
   logo?: string;
+  wordmark?: string;
   projects: MarketingProject[];
 }
 
@@ -222,10 +223,11 @@ export const marketingSections: MarketingSubSection[] = [
   },
   {
     id: "social-strategy",
-    title: "Social Media & Digital Strategy",
-    subtitle: "02 / DIGITAL & GROWTH",
+    title: "Mint Agencia Digital",
+    subtitle: "02 / Filming and Editing",
+    wordmark: "/images/mint-logo.png",
     description:
-      "High-retention short-form video series, organic growth frameworks, and platform-native storytelling optimized for algorithmic impact.",
+      "Mass media production and distribution in short-form, social media focused videos. Optimized for audience retention and commercial incentivization.",
     projects: [
       {
         id: "behind-the-lens-series",

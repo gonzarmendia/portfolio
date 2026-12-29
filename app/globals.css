@@ -1611,6 +1611,16 @@ a {
   letter-spacing: -0.04em;
 }
 
+.marketing-subsection__title--wordmark {
+  margin: 0 0 18px;
+}
+
+.marketing-subsection__wordmark {
+  width: min(100%, 210px);
+  height: auto;
+  display: block;
+}
+
 .marketing-subsection__desc {
   margin: 0;
   color: #62625d;
