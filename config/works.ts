@@ -186,9 +186,45 @@ export const filmmakingProjects: FilmmakingProject[] = [
 
 export const marketingSections: MarketingSubSection[] = [
   {
-    id: "brand-campaigns",
+    id: "brand-campaigns-recent",
     title: "Black Sheep",
     subtitle: "01 / Content Creation",
+    logo: "/images/black-sheep-logo.png",
+    description:
+      "Live event filming, social media content creation, and bold video editing built to stand out and engage audiences.",
+    projects: [
+      {
+        id: "recent-project-1",
+        title: "Liga de Combate",
+        subtitle: "Boxing Champion Marketing Campaign",
+        client: "Architectural Materials Brand",
+        year: "2026",
+        deliverables: ["Sporting Event", "Content Creation", "Promotional Video"],
+        description:
+          "Marketing video meant to promote boxing champion and event. Showcased in a live sporting assembly.",
+        thumbnail: "https://i.ytimg.com/vi/lOEzRr-8vTY/maxresdefault.jpg",
+        videoUrl: "https://youtu.be/lOEzRr-8vTY",
+        href: "/works/arch-materials-campaign",
+      },
+      {
+        id: "recent-project-2",
+        title: "Juvnight 2026 Recap",
+        subtitle: "Event Recap",
+        client: "Lumina Studio",
+        year: "2026",
+        deliverables: ["Recap Video", "Concert Filming", "Video Editing"],
+        description:
+          "Social media event recap highlighting live concert moments, atmosphere, and visual storytelling tailored for digital audiences.",
+        thumbnail: "https://i.ytimg.com/vi/AnpzNpBFHC0/oar2.jpg",
+        videoUrl: "https://youtube.com/shorts/AnpzNpBFHC0",
+        href: "/works/lumina-lifestyle",
+      },
+    ],
+  },
+  {
+    id: "brand-campaigns",
+    title: "Black Sheep",
+    subtitle: "02 / Content Creation",
     logo: "/images/black-sheep-logo.png",
     description:
       "Live event filming, social media content creation, and bold video editing built to stand out and engage audiences.",
@@ -224,7 +260,7 @@ export const marketingSections: MarketingSubSection[] = [
   {
     id: "social-strategy",
     title: "Mint Agencia Digital",
-    subtitle: "02 / Filming and Editing",
+    subtitle: "03 / Filming and Editing",
     wordmark: "/images/mint-logo.png",
     description:
       "Mass media production and distribution in short-form, social media focused videos. Optimized for audience retention and commercial incentivization.",
@@ -260,7 +296,7 @@ export const marketingSections: MarketingSubSection[] = [
   {
     id: "creative-direction",
     title: "IOTC",
-    subtitle: "03 / Documentary Reels",
+    subtitle: "04 / Documentary Reels",
     wordmark: "/images/iotc-logo.png",
     description:
       "Filmed interviews and awareness-driven documentary reels for IOTC, chronicling U.S. doctors providing donated medical equipment and specialized procedural training to local physicians in African communities.",
@@ -277,19 +313,6 @@ export const marketingSections: MarketingSubSection[] = [
         thumbnail: "https://i.ytimg.com/vi/O8bnp-DYfYM/oar2.jpg",
         videoUrl: "https://youtube.com/shorts/O8bnp-DYfYM",
         href: "/works/atelier-solitude",
-      },
-      {
-        id: "horizon-playbook",
-        title: "Horizon Visual Framework",
-        subtitle: "Creative Asset Playbook",
-        client: "Horizon Creative",
-        year: "2025",
-        deliverables: ["Brand Playbook", "Content Template Kit", "Ad Creative"],
-        metrics: "12+ Partner Brands Integrated",
-        description:
-          "Standardized visual guidelines and modular content templates enabling creative and marketing teams to produce consistent high-caliber campaigns.",
-        thumbnail: "/images/works-echoes.jpg",
-        href: "/works/horizon-playbook",
       },
     ],
   },
