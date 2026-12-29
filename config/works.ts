@@ -235,8 +235,7 @@ export const marketingSections: MarketingSubSection[] = [
         subtitle: "Viral Content Editing",
         client: "Perez Ramirez",
         year: "2026",
-        deliverables: ["Instagram Reels", "TikTok Framework", "Audio Design"],
-        metrics: "4.8M Organic Views / +85K Follower Growth",
+        deliverables: ["Instagram Reels", "TikTok Framework", "Promotional Reel"],
         description:
           "Short-form promotional reel showcasing Perez Ramirez's showroom and range of kitchen appliances and home essentials, crafted to highlight store offerings and drive customer interest.",
         thumbnail: "https://i.ytimg.com/vi/hFuAY_ab9eg/oar2.jpg",
@@ -249,8 +248,7 @@ export const marketingSections: MarketingSubSection[] = [
         subtitle: "Viral Trends Production",
         client: "O Boticario",
         year: "2026",
-        deliverables: ["Instagram Reels", "TikTok Framework", "Audio Design"],
-        metrics: "4.8M Organic Views / +85K Follower Growth",
+        deliverables: ["Instagram Reels", "Viral Trend", "Cinematography"],
         description:
           "Trend-driven short-form reel for O Boticario, a makeup and women's fragrance brand, leveraging a popular social media format to boost brand visibility and audience engagement.",
         thumbnail: "https://i.ytimg.com/vi/joWZ-Wj4Rvg/oar2.jpg",
@@ -463,7 +461,6 @@ export const projectsDetails: Record<string, ProjectDetails> = {
     fullDescription:
       "Short-form promotional reel showcasing Perez Ramirez's showroom and range of kitchen appliances and home essentials, crafted to highlight store offerings and drive customer interest.",
     role: "Creator, Strategist & Editor",
-    results: "4.8M Organic Views, +85K Follower Growth",
     tools: ["Final Cut Pro", "CapCut Pro", "Instagram Reels Insights"],
     links: [{ label: "Watch on YouTube", href: "https://youtube.com/shorts/hFuAY_ab9eg", target: "_blank" }],
   },
@@ -482,7 +479,6 @@ export const projectsDetails: Record<string, ProjectDetails> = {
     fullDescription:
       "Trend-driven short-form reel for O Boticario, a makeup and women's fragrance brand, leveraging a popular social media format to boost brand visibility and audience engagement.",
     role: "Creator, Strategist & Editor",
-    results: "4.8M Organic Views, +85K Follower Growth",
     tools: ["Final Cut Pro", "CapCut Pro", "Instagram Reels Insights"],
     links: [{ label: "Watch on YouTube", href: "https://youtube.com/shorts/joWZ-Wj4Rvg", target: "_blank" }],
   },
