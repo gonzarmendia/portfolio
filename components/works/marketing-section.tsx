@@ -45,7 +45,11 @@ export function MarketingSection({ sections }: MarketingSectionProps) {
                   <img
                     src={section.wordmark}
                     alt={section.title}
-                    className="marketing-subsection__wordmark"
+                    className={
+                      section.wordmarkSize === "compact"
+                        ? "marketing-subsection__wordmark marketing-subsection__wordmark--compact"
+                        : "marketing-subsection__wordmark"
+                    }
                   />
                 </h3>
               ) : section.logo ? (

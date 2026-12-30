@@ -1621,6 +1621,10 @@ a {
   display: block;
 }
 
+.marketing-subsection__wordmark--compact {
+  width: 84px;
+}
+
 .marketing-subsection__desc {
   margin: 0;
   color: #62625d;

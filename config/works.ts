@@ -44,6 +44,7 @@ export interface MarketingSubSection {
   description: string;
   logo?: string;
   wordmark?: string;
+  wordmarkSize?: "wide" | "compact";
   projects: MarketingProject[];
 }
 
@@ -187,11 +188,12 @@ export const filmmakingProjects: FilmmakingProject[] = [
 export const marketingSections: MarketingSubSection[] = [
   {
     id: "brand-campaigns-recent",
-    title: "Black Sheep",
-    subtitle: "01 / Content Creation",
-    logo: "/images/black-sheep-logo.png",
+    title: "Social Media Agency",
+    subtitle: "01 / Social Media",
+    wordmark: "/images/recent-agency-logo.png",
+    wordmarkSize: "compact",
     description:
-      "Live event filming, social media content creation, and bold video editing built to stand out and engage audiences.",
+      "Marketing agency working on promoting more than just personalities, but rather a whole nation.",
     projects: [
       {
         id: "recent-project-1",
