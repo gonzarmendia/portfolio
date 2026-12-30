@@ -43,6 +43,7 @@ export interface MarketingSubSection {
   subtitle: string;
   description: string;
   logo?: string;
+  stackedTitle?: [string, string];
   wordmark?: string;
   wordmarkSize?: "wide" | "compact";
   projects: MarketingProject[];
@@ -188,10 +189,10 @@ export const filmmakingProjects: FilmmakingProject[] = [
 export const marketingSections: MarketingSubSection[] = [
   {
     id: "brand-campaigns-recent",
-    title: "Social Media Agency",
+    title: "CIRCLE GROUP",
     subtitle: "01 / Social Media",
-    wordmark: "/images/recent-agency-logo.png",
-    wordmarkSize: "compact",
+    logo: "/images/recent-agency-logo.png",
+    stackedTitle: ["CIRCLE", "GROUP"],
     description:
       "Marketing agency working on promoting more than just personalities, but rather a whole nation.",
     projects: [

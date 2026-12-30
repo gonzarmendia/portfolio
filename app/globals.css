@@ -1587,11 +1587,21 @@ a {
   margin: 0 0 16px;
 }
 
+.marketing-subsection__brand--stacked {
+  gap: 14px;
+  margin: 0 0 18px;
+}
+
 .marketing-subsection__logo {
   width: 40px;
   height: auto;
   flex-shrink: 0;
   display: block;
+}
+
+.marketing-subsection__logo--circle {
+  width: auto;
+  height: 64px;
 }
 
 .marketing-subsection__title {
@@ -1609,6 +1619,35 @@ a {
   font-size: clamp(1.25rem, 2vw, 1.65rem);
   font-weight: 700;
   letter-spacing: -0.04em;
+}
+
+.marketing-subsection__title--stacked {
+  margin: 0;
+  height: 64px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2px 0;
+  color: #111111;
+  font-family: var(--font-syne), sans-serif;
+  text-transform: uppercase;
+}
+
+.marketing-subsection__title-top {
+  display: block;
+  font-size: 1.65rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 0.85;
+}
+
+.marketing-subsection__title-bottom {
+  display: block;
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 0.19em;
+  line-height: 0.88;
+  color: #2a2a28;
 }
 
 .marketing-subsection__title--wordmark {

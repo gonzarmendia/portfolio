@@ -52,6 +52,22 @@ export function MarketingSection({ sections }: MarketingSectionProps) {
                     }
                   />
                 </h3>
+              ) : section.logo && section.stackedTitle ? (
+                <div className="marketing-subsection__brand marketing-subsection__brand--stacked">
+                  <img
+                    src={section.logo}
+                    alt={`${section.title} logo`}
+                    className="marketing-subsection__logo marketing-subsection__logo--circle"
+                  />
+                  <h3 className="marketing-subsection__title marketing-subsection__title--stacked">
+                    <span className="marketing-subsection__title-top">
+                      {section.stackedTitle[0]}
+                    </span>
+                    <span className="marketing-subsection__title-bottom">
+                      {section.stackedTitle[1]}
+                    </span>
+                  </h3>
+                </div>
               ) : section.logo ? (
                 <div className="marketing-subsection__brand">
                   <img
