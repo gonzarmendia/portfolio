@@ -198,16 +198,16 @@ export const marketingSections: MarketingSubSection[] = [
     projects: [
       {
         id: "recent-project-1",
-        title: "Liga de Combate",
-        subtitle: "Boxing Champion Marketing Campaign",
-        client: "Architectural Materials Brand",
+        title: "Carolina Advertisement Reel",
+        subtitle: "Social Media Advertisement",
+        client: "Carolina",
         year: "2026",
-        deliverables: ["Sporting Event", "Content Creation", "Promotional Video"],
+        deliverables: ["Advertisement", "Social Media", "Promotional Video"],
         description:
-          "Marketing video meant to promote boxing champion and event. Showcased in a live sporting assembly.",
-        thumbnail: "https://i.ytimg.com/vi/lOEzRr-8vTY/maxresdefault.jpg",
-        videoUrl: "https://youtu.be/lOEzRr-8vTY",
-        href: "/works/arch-materials-campaign",
+          "Promotional social media reel showcasing Carolina's lifestyle and travel platform, crafted to spotlight Paraguayan culture, local economy, and personal storytelling.",
+        thumbnail: "https://i.ytimg.com/vi/F3T33_b0GOg/oar2.jpg",
+        videoUrl: "https://youtube.com/shorts/F3T33_b0GOg",
+        href: "/works/recent-project-1",
       },
       {
         id: "recent-project-2",
@@ -360,6 +360,23 @@ export const worksItems: WorksItem[] = [
 // =============================================================================
 
 export const projectsDetails: Record<string, ProjectDetails> = {
+  "recent-project-1": {
+    id: "recent-project-1",
+    title: "Carolina Advertisement Reel",
+    subtitle: "Social Media Advertisement",
+    client: "Carolina",
+    year: "2026",
+    thumbnail: "https://i.ytimg.com/vi/F3T33_b0GOg/oar2.jpg",
+    heroImage: "https://i.ytimg.com/vi/F3T33_b0GOg/oar2.jpg",
+    videoUrl: "https://youtube.com/shorts/F3T33_b0GOg",
+    description:
+      "Promotional social media reel showcasing Carolina's lifestyle and travel platform, crafted to spotlight Paraguayan culture, local economy, and personal storytelling.",
+    fullDescription:
+      "Promotional social media reel showcasing Carolina's lifestyle and travel platform, crafted to spotlight Paraguayan culture, local economy, and personal storytelling.",
+    role: "Video Editor & Content Creator",
+    tools: ["Premiere Pro", "DaVinci Resolve"],
+    links: [{ label: "Watch on YouTube", href: "https://youtube.com/shorts/F3T33_b0GOg", target: "_blank" }],
+  },
   "open-country": {
     id: "open-country",
     title: "Open Country",
