@@ -230,6 +230,31 @@ a {
   opacity: 1;
 }
 
+.cinematic-backdrop__embed-wrap {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 850ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cinematic-backdrop__embed-wrap[data-loaded="true"] {
+  opacity: 1;
+}
+
+.cinematic-backdrop__iframe {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: max(100%, 177.78dvh);
+  height: max(100%, 56.25vw);
+  transform: translate(-50%, -50%) scale(1.04);
+  border: 0;
+  pointer-events: none;
+}
+
 .cinematic-backdrop__overlay {
   position: absolute;
   z-index: 2;

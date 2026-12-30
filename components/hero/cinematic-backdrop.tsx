@@ -19,9 +19,11 @@ export function CinematicBackdrop({
         sizes="100vw"
         className="cinematic-backdrop__poster"
       />
-      {showVideo && siteConfig.showreel.videoSrc ? (
+      {showVideo &&
+      (siteConfig.showreel.youtubeId || siteConfig.showreel.videoSrc) ? (
         <BackgroundVideo
           src={siteConfig.showreel.videoSrc}
+          youtubeId={siteConfig.showreel.youtubeId}
           poster={siteConfig.showreel.posterSrc}
         />
       ) : null}

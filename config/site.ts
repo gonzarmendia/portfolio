@@ -16,6 +16,7 @@ export const siteConfig = {
   showreel: {
     // Add your compressed MP4 to public/videos, then set this to its public path.
     videoSrc: null as string | null,
+    youtubeId: "pDgztTnHhOg" as string | null,
     // Generated placeholder only; replace with a still from your own showreel.
     posterSrc: "/images/showreel-poster.png",
   },
